@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #a8427c;
+}
+
+h1 {
+  text-align: center;
+}
+
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  border: 1px solid #066344;
+  padding: 10px;
+  text-align: center;
+  background: rgb(201, 99, 192);
+  border-radius: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.cart-badge {
+  background: rgb(216, 176, 219);
+  padding: 5px 10px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
